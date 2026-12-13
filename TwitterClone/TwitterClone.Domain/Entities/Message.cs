@@ -1,20 +1,24 @@
 ﻿
-using System;
+namespace TwitterClone.Domain.Entities;
 
-namespace TwitterClone.Domain.Entities
+public class Message : BaseEntity
 {
-    public class Message
+    public Guid SenderId { get; set; }
+    public Guid ReceiverId { get; set; }
+    public string Content { get; set; }
+    public bool IsRead { get; set; }
+
+    public Message()
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+        Content = string.Empty;
+        IsRead = false;
+    }
 
-        public Guid SenderId { get; set; }
-        public Guid ReceiverId { get; set; }
-
-        public string Content { get; set; }
-
-        public bool IsRead { get; set; } = false;
-
-        public DateTime CreatedAt { get; set; }
-            = DateTime.UtcNow;
+    public Message(Guid senderId, Guid receiverId, string content)
+    {
+        SenderId = senderId;
+        ReceiverId = receiverId;
+        Content = content;
+        IsRead = false;
     }
 }

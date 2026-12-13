@@ -1,16 +1,18 @@
 ﻿
-using System;
+namespace TwitterClone.Domain.Entities;
 
-namespace TwitterClone.Domain.Entities
+public class Retweet : BaseEntity
 {
-    public class Retweet
+    public Guid UserId { get; set; }
+    public Guid TweetId { get; set; }
+
+    public Retweet()
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+    }
 
-        public Guid UserId { get; set; }
-        public Guid PostId { get; set; }
-
-        public DateTime CreatedAt { get; set; }
-            = DateTime.UtcNow;
+    public Retweet(Guid userId, Guid tweetId)
+    {
+        UserId = userId;
+        TweetId = tweetId;
     }
 }

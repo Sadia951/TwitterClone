@@ -1,16 +1,18 @@
 ﻿
-using System;
+namespace TwitterClone.Domain.Entities;
 
-namespace TwitterClone.Domain.Entities
+public class Bookmark : BaseEntity
 {
-    public class Bookmark
+    public Guid UserId { get; set; }
+    public Guid TweetId { get; set; }
+
+    public Bookmark()
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+    }
 
-        public Guid UserId { get; set; }
-        public Guid PostId { get; set; }
-
-        public DateTime CreatedAt { get; set; }
-            = DateTime.UtcNow;
+    public Bookmark(Guid userId, Guid tweetId)
+    {
+        UserId = userId;
+        TweetId = tweetId;
     }
 }

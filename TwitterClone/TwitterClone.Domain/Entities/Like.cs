@@ -1,17 +1,18 @@
 ﻿
-using System;
+namespace TwitterClone.Domain.Entities;
 
-namespace TwitterClone.Domain.Entities
+public class Like : BaseEntity
 {
-    public class Like
+    public Guid UserId { get; set; }
+    public Guid TweetId { get; set; }
+
+    public Like()
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+    }
 
-        public Guid UserId { get; set; }
-
-        public Guid TweetId { get; set; }
-
-        public DateTime CreatedAt { get; set; }
-            = DateTime.UtcNow;
+    public Like(Guid userId, Guid tweetId)
+    {
+        UserId = userId;
+        TweetId = tweetId;
     }
 }

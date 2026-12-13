@@ -1,19 +1,20 @@
 ﻿
-using System;
+namespace TwitterClone.Domain.Entities;
 
-namespace TwitterClone.Domain.Entities
+public class Tweet : BaseEntity
 {
-    public class Tweet
+    public Guid UserId { get; set; }
+    public string Content { get; set; }
+    public DateTime? UpdatedAt { get; set; }
+
+    public Tweet()
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+        Content = string.Empty;
+    }
 
-        public Guid UserId { get; set; }
-
-        public string Content { get; set; } = string.Empty;
-
-        public DateTime CreatedAt { get; set; }
-            = DateTime.UtcNow;
-
-        public DateTime? UpdatedAt { get; set; }
+    public Tweet(Guid userId, string content)
+    {
+        UserId = userId;
+        Content = content;
     }
 }
