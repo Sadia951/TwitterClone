@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to Chirp and join the conversation.">
+  <title>Login | Chirp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <header class="login-topbar">
+    <a class="brand-lockup" href="index.html" aria-label="Chirp home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.2 4.7c-.8.4-1.7.6-2.6.7a4.5 4.5 0 0 0 2-2.5 9 9 0 0 1-2.9 1.1 4.5 4.5 0 0 0-7.8 3.1c0 .4 0 .7.1 1A12.8 12.8 0 0 1 2.7 3.4a4.5 4.5 0 0 0 1.4 6 4.4 4.4 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1.3 18.4a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8v-.6a9.1 9.1 0 0 0 2.2-2.3Z"/></svg></span>
+      <span>chirp</span>
+    </a>
+    <span class="topbar-note">A place for every voice.</span>
+  </header>
+
+  <main class="login-layout">
+    <section class="login-intro">
+      <div class="intro-logo"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.2 4.7c-.8.4-1.7.6-2.6.7a4.5 4.5 0 0 0 2-2.5 9 9 0 0 1-2.9 1.1 4.5 4.5 0 0 0-7.8 3.1c0 .4 0 .7.1 1A12.8 12.8 0 0 1 2.7 3.4a4.5 4.5 0 0 0 1.4 6 4.4 4.4 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1.3 18.4a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8v-.6a9.1 9.1 0 0 0 2.2-2.3Z"/></svg></span><strong>Follow your interests.</strong></div>
+      <p class="intro-kicker">CONNECT · DISCOVER · SHARE</p>
+      <h1>See what's happening<br>in the world right now.</h1>
+      <p class="intro-copy">Join conversations, follow the people you care about, and discover new perspectives every day.</p>
+      <div class="intro-stats"><div><strong>250K+</strong><span>Community voices</span></div><div><strong>24/7</strong><span>Live conversations</span></div></div>
+    </section>
+
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="card-brand"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.2 4.7c-.8.4-1.7.6-2.6.7a4.5 4.5 0 0 0 2-2.5 9 9 0 0 1-2.9 1.1 4.5 4.5 0 0 0-7.8 3.1c0 .4 0 .7.1 1A12.8 12.8 0 0 1 2.7 3.4a4.5 4.5 0 0 0 1.4 6 4.4 4.4 0 0 1-2-.6v.1a4.5 4.5 0 0 0 3.6 4.4 4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1.3 18.4a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8v-.6a9.1 9.1 0 0 0 2.2-2.3Z"/></svg></span><span>chirp</span></div>
+      <span class="eyebrow">WELCOME BACK</span>
+      <h2 id="login-title">Login</h2>
+      <p class="card-subtitle">See what's happening in the world right now.</p>
+      <p class="join-copy">Join Chirp today.</p>
+
+      <form class="login-form" id="loginForm" novalidate>
+        <div class="form-field">
+          <label for="email">User ID / Phone / Email</label>
+          <input id="email" name="email" type="text" placeholder="Enter your ID, phone or email" autocomplete="username" required>
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        </div>
+        <a class="forgot-link" href="#">Forgot password?</a>
+        <p class="login-error" id="loginError" role="alert" aria-live="polite"></p>
+        <button class="primary-button login-submit" type="submit">Get started <span>→</span></button>
+      </form>
+      <p class="account-prompt">Don't have an account? <a href="#">Sign up</a></p>
+      <p class="account-prompt secondary-prompt">Have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+  <footer class="login-footer">About &nbsp; Help Center &nbsp; Terms of Service &nbsp; Privacy Policy &nbsp; © 2026 Chirp</footer>
+
+  <script>
+    // Front-end demo only: any non-empty ID and password opens the home page.
+    // Real authentication must be validated securely by a backend.
+    const loginForm = document.getElementById("loginForm");
+    const loginError = document.getElementById("loginError");
+
+    loginForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const userId = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+
+      if (!userId || !password) {
+        loginError.textContent = "Please enter both your ID and password.";
+        return;
+      }
+
+      loginError.textContent = "";
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
